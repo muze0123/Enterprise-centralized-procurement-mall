@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="40px" height="13px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="20.020761245674738" y1="12.95210526315789" x2="20.020761245674738" y2="0.015052631578946318" id="LinearGradient7551">
+      <stop id="Stop7552" stop-color="#ebebeb" stop-opacity="0" offset="0" />
+      <stop id="Stop7553" stop-color="#ebebeb" stop-opacity="0.0196078431372549" offset="0.01" />
+      <stop id="Stop7554" stop-color="#eaeaea" stop-opacity="0.25098039215686274" offset="0.12" />
+      <stop id="Stop7555" stop-color="#e9e9e9" stop-opacity="0.45098039215686275" offset="0.23" />
+      <stop id="Stop7556" stop-color="#e8e8e8" stop-opacity="0.6196078431372549" offset="0.34" />
+      <stop id="Stop7557" stop-color="#e7e7e7" stop-opacity="0.7607843137254902" offset="0.46" />
+      <stop id="Stop7558" stop-color="#e7e7e7" stop-opacity="0.8588235294117647" offset="0.58" />
+      <stop id="Stop7559" stop-color="#e6e6e6" stop-opacity="0.9411764705882353" offset="0.71" />
+      <stop id="Stop7560" stop-color="#e6e6e6" stop-opacity="0.9882352941176471" offset="0.84" />
+      <stop id="Stop7561" stop-color="#e6e6e6" offset="1" />
+    </linearGradient>
+  </defs>
+  <g transform="matrix(1 0 0 1 -1039 -433 )">
+    <path d="M 40 13  C 39.42006920415225 8.46505263157895  35.083737024221456 4.975578947368423  29.814532871972325 4.975578947368423  C 28.900711217214308 4.977716554163094  27.990432178649932 5.08797425861659  27.103114186851215 5.3039999999999985  C 25.49204152249136 2.1867368421052658  21.922491349480975 0.015052631578949236  17.76608996539793 0.015052631578949236  C 12.941176470588243 0.015052631578949236  8.90795847750866 2.942105263157895  7.811764705882361 6.881789473684205  C 7.710726643598624 6.881789473684205  7.61107266435987 6.863999999999996  7.510034602076131 6.863999999999996  C 4.049826989619384 6.863999999999996  1.1058823529411816 9.411999999999997  0.04290657439446988 13  L 40 13  Z " fill-rule="nonzero" fill="url(#LinearGradient7551)" stroke="none" transform="matrix(1 0 0 1 1039 433 )" />
+  </g>
+</svg>

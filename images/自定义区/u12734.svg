@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="30px" height="30px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1 0 0 1 -280 -265 )">
+    <path d="M 295 265.5  C 303.12 265.5  309.5 271.88  309.5 280  C 309.5 288.12  303.12 294.5  295 294.5  C 286.88 294.5  280.5 288.12  280.5 280  C 280.5 271.88  286.88 265.5  295 265.5  Z " fill-rule="nonzero" fill="#8cc152" stroke="none" />
+  </g>
+</svg>

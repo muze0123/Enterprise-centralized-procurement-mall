@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="75px" height="24px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="37.487167300380264" y1="23.862658959537562" x2="37.487167300380264" y2="0.049942196531787886" id="LinearGradient7573">
+      <stop id="Stop7574" stop-color="#ebebeb" stop-opacity="0" offset="0" />
+      <stop id="Stop7575" stop-color="#ebebeb" stop-opacity="0.0196078431372549" offset="0.01" />
+      <stop id="Stop7576" stop-color="#eaeaea" stop-opacity="0.25098039215686274" offset="0.12" />
+      <stop id="Stop7577" stop-color="#e9e9e9" stop-opacity="0.45098039215686275" offset="0.23" />
+      <stop id="Stop7578" stop-color="#e8e8e8" stop-opacity="0.6196078431372549" offset="0.34" />
+      <stop id="Stop7579" stop-color="#e7e7e7" stop-opacity="0.7607843137254902" offset="0.46" />
+      <stop id="Stop7580" stop-color="#e7e7e7" stop-opacity="0.8588235294117647" offset="0.58" />
+      <stop id="Stop7581" stop-color="#e6e6e6" stop-opacity="0.9411764705882353" offset="0.71" />
+      <stop id="Stop7582" stop-color="#e6e6e6" stop-opacity="0.9882352941176471" offset="0.84" />
+      <stop id="Stop7583" stop-color="#e6e6e6" offset="1" />
+    </linearGradient>
+  </defs>
+  <g transform="matrix(1 0 0 1 -1092 -443 )">
+    <path d="M 0.11692015209125378 23.862658959537555  C 1.2019961977186322 15.602774566473993  9.313688212927763 9.182427745664747  19.170627376425863 9.182427745664747  C 20.87895912605922 9.186125071923547  22.58069763616631 9.38872164650991  24.23954372623574 9.785895953757219  C 27.253802281368817 4.048092485549127  33.93536121673004 0.04994219653177803  41.70342205323195 0.04994219653177803  C 50.72908745247148 0.04994219653177803  58.278992395437264 5.439537572254324  60.32366920152092 12.689479768786114  C 60.513307984790885 12.681156069364159  60.69866920152092 12.657572254335244  60.894011406844115 12.657572254335244  C 67.37880228136883 12.657572254335244  72.87119771863118 17.34797687861271  74.86739543726237 23.862658959537555  L 0.11692015209125378 23.862658959537555  Z " fill-rule="nonzero" fill="url(#LinearGradient7573)" stroke="none" transform="matrix(1 0 0 1 1092 443 )" />
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="8px" height="13px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="-3.0400000000000063" y1="1.4949999999999912" x2="5.226666666666674" y2="13.376170212765963" id="LinearGradient7705">
+      <stop id="Stop7706" stop-color="#cfcfcf" offset="0" />
+      <stop id="Stop7707" stop-color="#cacaca" offset="0.17" />
+      <stop id="Stop7708" stop-color="#bababa" offset="0.39" />
+      <stop id="Stop7709" stop-color="#a1a1a1" offset="0.62" />
+      <stop id="Stop7710" stop-color="#7e7e7e" offset="0.87" />
+      <stop id="Stop7711" stop-color="#696969" offset="1" />
+    </linearGradient>
+  </defs>
+  <g transform="matrix(1 0 0 1 -1111 -430 )">
+    <path d="M 0.7366666666666598 0.6430851063829756  L 7.615000000000009 9.790106382978703  C 7.859547486845315 10.114330815895714  7.989232268988398 10.489105352444046  7.989232268988398 10.871595844223373  C 7.989232268988398 11.99718540534437  6.88981299459986 12.909754625850178  5.533333333333341 12.91010638297871  L 0 12.91010638297871  L 0 0.030425531914897393  C 0.3085315682129135 0.1889588961098271  0.5536529844353026 0.39802058876294394  0.7366666666666598 0.6430851063829756  Z " fill-rule="nonzero" fill="url(#LinearGradient7705)" stroke="none" transform="matrix(1 0 0 1 1111 430 )" />
+  </g>
+</svg>

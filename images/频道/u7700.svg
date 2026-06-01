@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="370px" height="250px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter x="616px" y="615px" width="370px" height="250px" filterUnits="userSpaceOnUse" id="filter7427">
+      <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.34901960784313724 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget7428">
+      <path d="M 622 625  A 4 4 0 0 1 626 621 L 976 621  A 4 4 0 0 1 980 625 L 980 855  A 4 4 0 0 1 976 859 L 626 859  A 4 4 0 0 1 622 855 L 622 625  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -616 -615 )">
+    <use xlink:href="#widget7428" filter="url(#filter7427)" />
+    <use xlink:href="#widget7428" />
+  </g>
+</svg>

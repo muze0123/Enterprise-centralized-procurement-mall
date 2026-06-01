@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="8px" height="13px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient gradientUnits="userSpaceOnUse" x1="2.1175510204081647" y1="2.886276595744688" x2="8.70204081632653" y2="12.546382978723411" id="LinearGradient7731">
+      <stop id="Stop7732" stop-color="#cfcfcf" offset="0" />
+      <stop id="Stop7733" stop-color="#cacaca" offset="0.17" />
+      <stop id="Stop7734" stop-color="#bababa" offset="0.39" />
+      <stop id="Stop7735" stop-color="#a1a1a1" offset="0.62" />
+      <stop id="Stop7736" stop-color="#7e7e7e" offset="0.87" />
+      <stop id="Stop7737" stop-color="#696969" offset="1" />
+    </linearGradient>
+  </defs>
+  <g transform="matrix(1 0 0 1 -1073 -430 )">
+    <path d="M 7.248979591836722 0.6430851063829756  C 7.4259387605621505 0.3951175595620977  7.668510232174552 0.18538043415220087  8 0.030425531914897393  L 8 12.910106382978727  L 2.5567346938775457 12.91010638297871  C 2.5552453759595366 12.910108723609772  2.5537560557957812 12.91010989392605  2.5522667353144355 12.91010989392605  C 1.2222748887831436 12.91010989392605  0.14410347000831297 11.996818412862812  0.14410347000831297 10.870216276904772  C 0.14410347000831297 10.488313408163153  0.27066613443975607 10.114079991527182  0.5093877551020416 9.790106382978735  L 7.248979591836722 0.6430851063829756  Z " fill-rule="nonzero" fill="url(#LinearGradient7731)" stroke="none" transform="matrix(1 0 0 1 1073 430 )" />
+  </g>
+</svg>

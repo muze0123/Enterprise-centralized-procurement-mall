@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="310px" height="274px" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter x="1245px" y="1295px" width="310px" height="274px" filterUnits="userSpaceOnUse" id="filter7234">
+      <feOffset dx="0" dy="0" in="SourceAlpha" result="shadowOffsetInner" />
+      <feGaussianBlur stdDeviation="2.5" in="shadowOffsetInner" result="shadowGaussian" />
+      <feComposite in2="shadowGaussian" operator="atop" in="SourceAlpha" result="shadowComposite" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.34901960784313724 0  " in="shadowComposite" />
+    </filter>
+    <g id="widget7235">
+      <path d="M 1251 1305  A 4 4 0 0 1 1255 1301 L 1545 1301  A 4 4 0 0 1 1549 1305 L 1549 1559  A 4 4 0 0 1 1545 1563 L 1255 1563  A 4 4 0 0 1 1251 1559 L 1251 1305  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" />
+      <path d="M 1250.5 1305  A 4.5 4.5 0 0 1 1255 1300.5 L 1545 1300.5  A 4.5 4.5 0 0 1 1549.5 1305 L 1549.5 1559  A 4.5 4.5 0 0 1 1545 1563.5 L 1255 1563.5  A 4.5 4.5 0 0 1 1250.5 1559 L 1250.5 1305  Z " stroke-width="1" stroke-dasharray="9,4" stroke="#797979" fill="none" stroke-dashoffset="0.5" />
+    </g>
+  </defs>
+  <g transform="matrix(1 0 0 1 -1245 -1295 )">
+    <use xlink:href="#widget7235" filter="url(#filter7234)" />
+    <use xlink:href="#widget7235" />
+  </g>
+</svg>

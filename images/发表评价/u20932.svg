@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" width="80px" height="80px" xmlns="http://www.w3.org/2000/svg">
+  <g transform="matrix(1 0 0 1 -1048 -1946 )">
+    <path d="M 1088 1950  C 1108.16 1950  1124 1965.84  1124 1986  C 1124 2006.16  1108.16 2022  1088 2022  C 1067.84 2022  1052 2006.16  1052 1986  C 1052 1965.84  1067.84 1950  1088 1950  Z " fill-rule="nonzero" fill="#ffffff" stroke="none" fill-opacity="0" />
+    <path d="M 1088 1948.5  C 1109 1948.5  1125.5 1965  1125.5 1986  C 1125.5 2007  1109 2023.5  1088 2023.5  C 1067 2023.5  1050.5 2007  1050.5 1986  C 1050.5 1965  1067 1948.5  1088 1948.5  Z " stroke-width="5" stroke="#ffffff" fill="none" />
+  </g>
+</svg>
